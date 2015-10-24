@@ -106,3 +106,8 @@ and to the
 [Pamukkale Üniversitesi ](http://www.pau.edu.tr/)
 
 Special thanks to Mr.Volkan Oransoy 
+
+[ Bulutkare (Note: Bulutkare is a native cloud VPS / VDS service IAn initiative that should be supported..)] (https://bulutkare.com/)
+
+
+[ DigitalOcean for the Pisi Linux Websites and the Forum] (https://www.digitalocean.com/)
