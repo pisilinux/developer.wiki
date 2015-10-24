@@ -107,7 +107,8 @@ and to the
 
 Special thanks to Mr.Volkan Oransoy 
 
-[ Bulutkare (Note: Bulutkare is a native cloud VPS / VDS service IAn initiative that should be supported..)] (https://bulutkare.com/)
+[Bulutkare (Note: Bulutkare is a native cloud VPS / VDS service IAn initiative that should be supported..)]
+  (https://bulutkare.com/)
 
 
-[ DigitalOcean for the Pisi Linux Websites and the Forum] (https://www.digitalocean.com/)
+[DigitalOcean for the Pisi Linux Websites and the Forum] (https://www.digitalocean.com/)
